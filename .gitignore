@@ -1,0 +1,15 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+data/
+*.db*
+*.log
+# third-party content (real users' profiles/screens) - kept local, repo is public
+reference-screenshots/
+comparison-screenshots/
+*storageState*
+cookies*.json

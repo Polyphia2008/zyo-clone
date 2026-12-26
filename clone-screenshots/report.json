@@ -1,0 +1,321 @@
+{
+ "results": [
+  [
+   true,
+   "landing desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "login desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "register desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "pricing desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "profile-luna desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "profile-kai desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "landing mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "login mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "register mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "pricing mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "profile-luna mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "profile-kai mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "Three.js canvas renders on landing"
+  ],
+  [
+   true,
+   "claim bar reports a taken name"
+  ],
+  [
+   true,
+   "claim bar reports a free name"
+  ],
+  [
+   true,
+   "claim carries the username to /register"
+  ],
+  [
+   true,
+   "without WebGL: page works with CSS fallback"
+  ],
+  [
+   true,
+   "Sonner warning toast with icon on empty form"
+  ],
+  [
+   true,
+   "Sonner error toast on server-side validation"
+  ],
+  [
+   true,
+   "register signs in and opens the dashboard"
+  ],
+  [
+   true,
+   "session cookie is HttpOnly + SameSite=Lax"
+  ],
+  [
+   true,
+   "login shows a Sonner success toast with icon"
+  ],
+  [
+   true,
+   "profile save -> success toast"
+  ],
+  [
+   true,
+   "image upload"
+  ],
+  [
+   true,
+   "add social link"
+  ],
+  [
+   true,
+   "upload audio + synced lyrics"
+  ],
+  [
+   true,
+   "add clock widget"
+  ],
+  [
+   true,
+   "public page shows saved profile"
+  ],
+  [
+   true,
+   "public page shows uploaded avatar and link"
+  ],
+  [
+   true,
+   "public page shows track and clock"
+  ],
+  [
+   true,
+   "synced lyrics follow playback"
+  ],
+  [
+   true,
+   "copy link toast"
+  ],
+  [
+   true,
+   "like"
+  ],
+  [
+   true,
+   "report profile"
+  ],
+  [
+   true,
+   "analytics counted the visit and click (views=1, clicks=1)"
+  ],
+  [
+   true,
+   "repeat view within 30 min is not double counted"
+  ],
+  [
+   true,
+   "normal user gets 403 from admin API"
+  ],
+  [
+   true,
+   "normal user cannot list users"
+  ],
+  [
+   true,
+   "normal user is redirected away from /admin"
+  ],
+  [
+   true,
+   "anonymous gets 401"
+  ],
+  [
+   true,
+   "Free account cannot enable a Premium setting"
+  ],
+  [
+   true,
+   "mass-assignment of role rejected"
+  ],
+  [
+   true,
+   "javascript: URL rejected"
+  ],
+  [
+   true,
+   "javascript: link rejected"
+  ],
+  [
+   true,
+   "cannot delete another user's link"
+  ],
+  [
+   true,
+   "cross-origin write rejected"
+  ],
+  [
+   true,
+   "upload with spoofed MIME type rejected"
+  ],
+  [
+   true,
+   "demo Premium upgrade"
+  ],
+  [
+   true,
+   "Premium settings unlocked after upgrade"
+  ],
+  [
+   true,
+   "admin can open /admin"
+  ],
+  [
+   true,
+   "admin search"
+  ],
+  [
+   true,
+   "admin changes role"
+  ],
+  [
+   true,
+   "admin moderates a reported link"
+  ],
+  [
+   true,
+   "admin resolves a report"
+  ],
+  [
+   true,
+   "admin locks an account"
+  ],
+  [
+   true,
+   "locked account loses its session"
+  ],
+  [
+   true,
+   "locked profile goes offline"
+  ],
+  [
+   true,
+   "dashboard/overview desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/analytics desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/badge desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/setting desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/customize desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/metadata desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/socials desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/layouts desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/widgets desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/music desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/templates desktop: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/overview mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/analytics mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/badge mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/setting mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/customize mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/metadata mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/socials mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/layouts mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/widgets mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/music mobile: no horizontal overflow (0px)"
+  ],
+  [
+   true,
+   "dashboard/templates mobile: no horizontal overflow (0px)"
+  ]
+ ],
+ "problems": []
+}
